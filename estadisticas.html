@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estadísticas — COMI MC</title>
+  <meta name="description" content="Estado en vivo y estadísticas de COMI MC: jugadores conectados, versión y disponibilidad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Russo+One&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/icon.png" alt="">
+      COMI&nbsp;MC
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="comandos.html">Comandos</a></li>
+      <li><a href="estadisticas.html" aria-current="page">Estadísticas</a></li>
+      <li><a href="reglas.html">Reglas</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="soporte.html">Soporte</a></li>
+      <li><a href="apoyanos.html">Apóyanos</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="wrap hero-anim">
+      <span class="eyebrow">Estadísticas</span>
+      <h1>Rankings de jugadores</h1>
+      <p>
+        Las estadísticas de los jugadores de <span class="mono">COMIMC.MINEHOST.PRO</span>,
+        actualizadas en vivo desde el servidor.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">Rankings</span>
+      <h2>Tabla de jugadores</h2>
+      <div class="section-intro">
+        <p>Los mejores jugadores del servidor según sus estadísticas en vivo. Eligí una categoría.</p>
+      </div>
+
+      <div class="stat-tabs" data-ranking-tabs role="tablist"></div>
+
+      <div class="table-scroll">
+        <table class="ranking-table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Jugador</th>
+              <th scope="col" data-ranking-valhead>Valor</th>
+            </tr>
+          </thead>
+          <tbody data-ranking-body>
+            <tr><td colspan="3" class="rk-msg">Cargando…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="stat-note" data-ranking-note></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">Buscador</span>
+      <h2>Estadísticas de un jugador</h2>
+      <div class="section-intro">
+        <p>Escribe un nombre de usuario para ver sus estadísticas completas.</p>
+      </div>
+      <form class="player-search" data-player-form>
+        <input type="text" placeholder="Nombre de usuario…" autocomplete="off" spellcheck="false" data-player-input aria-label="Nombre de usuario">
+        <button type="submit" class="btn btn-brasa">Buscar</button>
+      </form>
+      <div data-player-result></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2026 COMI MC — <span class="mono">COMIMC.MINEHOST.PRO</span></p>
+    <nav aria-label="Enlaces del pie">
+      <a href="reglas.html">Reglas</a>
+      <a href="soporte.html">Soporte</a>
+      <a href="apoyanos.html">Apóyanos</a>
+      <a href="https://discord.gg/Gqmgyq7Qt" target="_blank" rel="noopener">Discord</a>
+      <a href="https://chat.whatsapp.com/Dm9pvcTGkVi1HXLzb7IekU" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
