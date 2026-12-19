@@ -1,6 +1,6 @@
 /* COMI MC [Ruthenium Server] — JS compartido */
 
-const SERVER_IP = "COMIMC.MINEHOST.PRO";
+const SERVER_IP = "COMIMC.SRVMC.COM";
 
 // API de estadísticas del servidor (mod PlanStats).
 //
