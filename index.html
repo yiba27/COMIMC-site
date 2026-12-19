@@ -7,7 +7,7 @@
   <meta name="description" content="COMI MC: servidor anárquico de Minecraft 1.21.11+, Java y Bedrock, premium y no premium. IP: comimc.srvmc.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Russo+One&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Russo+One&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -35,31 +35,39 @@
 <main>
 
   <section class="hero">
-    <div class="wrap hero-anim">
-      <div class="hero-head">
-        <img class="hero-logo" src="assets/icon.png" alt="Logo de COMI MC">
-        <h1>
+    <div class="wrap hero-grid hero-anim">
+      <div class="hero-panel">
+        <div class="hero-head">
+          <img class="hero-logo" src="assets/icon.png" alt="Logo de COMI MC">
+          <h1>
           COMI MC
           <span class="sub">Servidor anarquico 26.2+</span>
         </h1>
-      </div>
-
-      <p class="lead">
+        </div>
+        <p class="lead">
        Comi MC es un servidor anarquico "vanilla". Este cuenta con algunas modificaciones pequeñas que mejoran la experiencia del jugador; como un sistema de teams, deadchests, rangos y más. El servidor está tanto para usuarios premium, no premium; Java y Bedrock.
       </p>
-
-      <div class="ip-block">
+        <div class="hero-actions">
+          <a class="btn btn-brasa" href="https://discord.gg/2mEXJ6WGcP" target="_blank" rel="noopener">Unirse al Discord</a>
+          <a class="btn btn-metal" href="https://chat.whatsapp.com/Dm9pvcTGkVi1HXLzb7IekU" target="_blank" rel="noopener">Grupo de WhatsApp</a>
+        </div>
+      </div>
+      <aside class="join-cards" aria-label="Conectarte al servidor">
         <button class="ip-copy" type="button" title="Copiar IP al portapapeles">
-          <span class="ip-label">ip:</span>
-          comimc.srvmc.com
-          <span class="hint">Clic para copiar</span>
+          <span>
+            <span class="ip-label">IP de Java</span>
+            <span class="ip-value">comimc.srvmc.com</span>
+          </span>
+          <span class="hint">Copiar IP</span>
         </button>
-      </div>
-
-      <div class="ip-block">
-        <a class="btn btn-brasa" href="https://discord.gg/2mEXJ6WGcP" target="_blank" rel="noopener">Unirse al Discord</a>
-        <a class="btn btn-metal" href="https://chat.whatsapp.com/Dm9pvcTGkVi1HXLzb7IekU" target="_blank" rel="noopener">Grupo de WhatsApp</a>
-      </div>
+        <div class="join-card">
+          <span>
+            <span class="ip-label">Bedrock</span>
+            <span class="ip-value">IP: comimc.srvmc.com</span>
+            <span class="ip-value">Puerto: 25549</span>
+          </span>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -89,7 +97,7 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="como-entrar">
     <div class="wrap">
       <span class="eyebrow">Cómo entrar</span>
       <h2>Tres pasos y estás jugando</h2>
@@ -100,9 +108,9 @@
         </div>
         <div class="card">
           <h3>2. Añadi el servidor</h3>
-          <p>En Minecraft 26.2+, anda a Multijugador → Añadir servidor y pega la dirección. En Bedrock usa estos datos:</p>
+          <p>En Minecraft 26.2+, anda a Multijugador → Añadir servidor y pega la dirección.</p>
           <p><strong>BEDROCK:</strong><br>
-          Ip: <span class="mono">sp-21.magnohost.com.br:25590</span><br>
+          Ip: <span class="mono">comimc.srvmc.com</span><br>
           Puerto: <span class="mono">25549</span></p>
         </div>
         <div class="card">

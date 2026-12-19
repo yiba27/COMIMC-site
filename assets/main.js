@@ -1,13 +1,13 @@
-/* COMI MC [Ruthenium Server] — JS compartido */
+/* COMI MC — JS compartido */
 
-const SERVER_IP = "COMIMC.SRVMC.COM";
+const SERVER_IP = "comimc.srvmc.com";
 
-// API de estadísticas del servidor (mod PlanStats).
+// API de estadísticas del servidor (plugin PlanStats).
 //
 // - En local (probando en la misma PC del server) usa localhost:8805.
 // - Publicada en internet usa un Cloudflare Worker como proxy en
-//   stats.comimc.com.ar, que reenvía a sv31.minehost.pro:25547 (el puerto
-//   real del mod en el hosting) con HTTPS.
+//   stats.comimc.com.ar, que reenvía a sp-21.magnohost.com.br:25506 (el puerto
+//   real del plugin PlanStats en el hosting) con HTTPS.
 const STATS_API_PUBLIC = "https://stats.comimc.com.ar";
 const STATS_API_LOCAL = "http://localhost:8805";
 
